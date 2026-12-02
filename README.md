@@ -12,8 +12,8 @@ and tools can shrink command output, often by 60-90%, before it enters the conte
 composer require papi-ai/rtk
 ```
 
-Requires `papi-ai/papi-core` `^0.11` and the [`rtk`](https://github.com/rtk-ai/rtk) binary on
-your `PATH` (`brew install rtk`, or see the RTK install docs).
+Requires the [`rtk`](https://github.com/rtk-ai/rtk) binary on your `PATH` (`brew install rtk`, or
+see the RTK install docs).
 
 ## Usage
 
